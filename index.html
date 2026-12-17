@@ -1,0 +1,56 @@
+<!doctype html>
+<>
+  <head>
+    <title>Very Simple Calculator</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        text-align: center;
+        margin-top: 50px;
+      }
+
+      input {
+        width: 200px;
+        height: 35px;
+        font-size: 20px;
+        text-align: right;
+        margin-bottom: 10px;
+      }
+
+      button {
+        width: 45px;
+        height: 45px;
+        font-size: 18px;
+        margin: 2px;
+      }
+    </style>
+  </head>
+  <b>
+    <h2>Simple Calculator</h2>
+
+    <input type="text" id="screen" disabled /><br />
+
+    <button onclick="add('7')">7</button>
+    <button onclick="add('8')">8</button>
+    <button onclick="add('9')">9</button>
+    <button onclick="add('/')">/</button><br />
+
+    <button onclick="add('4')">4</button>
+    <button onclick="add('5')">5</button>
+    <button onclick="add('6')">6</button>
+    <button onclick="add('*')">*</button><br />
+
+    <button onclick="add('1')">1</button>
+    <button onclick="add('2')">2</button>
+    <button onclick="add('3')">3</button>
+    <button onclick="add('-')">-</button><br />
+
+    <button onclick="add('0')">0</button>
+    <button onclick="add('.')">.</button>
+    <button onclick="clearScreen()">C</button>
+    <button onclick="add('+')">+</button><br />
+
+    <button onclick="solve()" style="width: 202px; margin-top: 5px">=</button>
+
+    <script src="script.js"></script>
+
